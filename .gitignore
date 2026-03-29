@@ -1,0 +1,19 @@
+# Environments
+backend/venv/
+backend/js_env/node_modules/
+backend/__pycache__/
+backend/.pytest_cache/
+frontend/node_modules/
+
+# Secrets
+.env
+secret.key
+
+# Coverage metrics
+.coverage
+coverage.json
+report.json
+
+# Temp Files
+*.log
+.DS_Store
