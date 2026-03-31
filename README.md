@@ -2,7 +2,7 @@
 
 A production-ready full-stack application that automatically generates, executes, and analyzes Pytest unit tests for Python code using Abstract Syntax Tree (AST) parsing and AI-driven logic.
 
-## 🚀 Features
+##  Features
 
 - **Code Understanding Engine**: Parses Python code via AST to extract metadata, arguments, loops, and conditions.
 - **Rule-Based & AI Generation**: Deterministically generates edge-cases and basic valid test cases, while using an LLM (OpenAI) to generate sophisticated edge cases.
@@ -10,12 +10,12 @@ A production-ready full-stack application that automatically generates, executes
 - **Coverage Analysis**: Calculates uncovered lines and structural coverage.
 - **Modern UI**: Dark-themed React application with a Monaco Editor for a great UX. Includes syntax highlighting, loading states, file export (copy/download), and tabbed execution views.
 
-## 🏗️ Architecture
+##  Architecture
 
 - **Backend**: Python 3, FastAPI, Pytest, Coverage, OpenAI API
 - **Frontend**: React (Vite), Tailwind CSS v4, Monaco Editor, Axios
 
-## 🛠️ How to Run
+##  How to Run
 
 ### 1. Start the Backend
 ```bash
@@ -43,7 +43,7 @@ npm run dev
 ```
 The React frontend will start on `http://localhost:5173`. Open this in your browser to start generating tests!
 
-## 📸 Usage
+## Usage
 
 1. Paste your python code into the left editor panel.
 2. Click **Generate Tests**. Wait for the API to compile rule-based and AI-based responses.
