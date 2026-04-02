@@ -12,8 +12,8 @@ A production-ready full-stack application that automatically generates, executes
 
 ##  Architecture
 
-- **Backend**: Python 3, FastAPI, Pytest, Coverage, OpenAI API
-- **Frontend**: React (Vite), Tailwind CSS v4, Monaco Editor, Axios
+- **Backend**: Python 3, FastAPI, Pytest, Coverage, OpenAI API.
+- **Frontend**: React (Vite), Tailwind CSS v4, Monaco Editor, Axios.
 
 ##  How to Run
 
